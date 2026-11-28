@@ -1,0 +1,8 @@
+# Configuração do site do CineCastOn no Netlify
+[build]
+  publish = "site"
+  functions = "netlify/functions"
+  command = ""
+
+[functions]
+  node_bundler = "esbuild"
