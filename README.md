@@ -1,2 +1,2 @@
 # cinecaston
-CineCastOn: player de video para as listas M3U e Xtram do proprio usuario. Downloads do app.
+CineCastOn: player de video para as listas M3U e Xtream do proprio usuario. Downloads do app.
