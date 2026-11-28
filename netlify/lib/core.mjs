@@ -9,8 +9,8 @@ import crypto from "node:crypto";
 export const LYNX_BASE = process.env.LYNX_BASE || "https://lynxpix.cc/api/v1";
 
 export const PLANS = {
-  A: { cents: 3500, label: "CineCastOn - Plano 1 ano" },
-  V: { cents: 10000, label: "CineCastOn - Plano Vitalicio" },
+  A: { cents: 4250, label: "CineCastOn - Plano 1 ano" },
+  V: { cents: 8500, label: "CineCastOn - Plano Vitalicio" },
 };
 
 const ALPH = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
